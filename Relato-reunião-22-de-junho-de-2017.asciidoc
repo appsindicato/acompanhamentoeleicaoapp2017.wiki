@@ -1,0 +1,24 @@
+**Presentes: **
+Nadia Brixner, Edson Cruz, Maurício, Thiago Calheiros, João Paulo Mehl, Valdecir Picotti
+
+### Sugestões acatada pelo GT Eleitoral APP 2017: 
+ 
+* Sugerimos que que a APP e a contratada assinem um aditivo determinando que a licença do software será em: CC-BY-SA (Atribuição-Compartilhar Igual https://br.creativecommons.org/licencas/) de modo que o código do sistema seja em software livre;
+* Sugerimos a criação de uma conta da APP no Github.com, de modo a tornar público e suscetível a contribuições e auditoria externa tanto código como documentação do processo eleitoral, além do fortalecimento da cultura da liberdade do conhecimento;
+* Sugerimos que todo código desenvolvido até agora deverá ser migrado para o Github e o fluxo de desenvolvimento deve seguir por lá, tal qual a documentação e manuais de uso;
+* Pactuamos no modelo ágil de desenvolvimento, sendo que a documentação do projeto deverá seguir este padrão
+
+### Decisões tomadas ou pendentes: 
+
+* Foi identificada a necessidade de uma decisão final sobre a forma de voto em separado, que hoje consiste, segundo o regimento interno, em: 
+* Só pode ser voto em separado em duas situações: 
+* Dirigente sindical, mesário que esteja fora de sua área, sendo que estes serão previamente informados; 
+* Sindicalizado que não estiver na lista e que comprove pagamento das 3 últimas, sendo que ele precisa ser daquele núcleo regional; 
+
+* Definir se os votos em BRANCO E NULO terão uma opção independente (Botões) ou será registrado no sistema através do preenchimento em branco ou números não existentes;
+* Definir se a busca será por Nome e RG ou só por RG. Sendo que nossa sugestão é que possibilite a busca tanto por RG quanto por nome de modo a facilitar o uso pelos eleitores e mesários;
+* A contratada ficou responsável de nos enviar o MOCKUP em imagem para que possamos fazer os devidos comentários sobre a usabilidade da proposta; 
+* Identificamos que na proposta comercial apresentada existe a necessidade de uma melhor definição quanto a criptografia utilizada para a votação, de modo a segurnaça da eleição seja garantida.
+
+Atenciosamente,
+João Paulo Mehl
