@@ -11,4 +11,14 @@ Com o intuito de preparar a reunião de apresentação do sistema no dia 08 de a
 
       d. Sugerimos que as listas sejam disponibilizadas em formato aberto;
 
-   3. No que tange os APOSENTADOS E VOTOS EM SEPARADO, sugerimos que seja melhor esclarecida qual a forma que ser pretende dar para garantir estes votos. Como será o procedimento para tal? 
+   3. No que tange os APOSENTADOS E VOTOS EM SEPARADO, sugerimos que seja melhor esclarecida qual a forma que ser pretende dar para garantir estes votos. Como será o procedimento para tal?
+
+   4. Como será a criptografia, qual o esquema será possível a reversão de um voto?
+
+   5. Como será o backup das urnas, foram pedidos 2 métodos, ambos foram implementados? com irão funcionar?
+
+   6. Como será feita a transmissão dos dados, como que pode ser acompanhado?
+
+   7. Como validar se a urna está funcionando corretamente após a inicialização?
+
+   8. Como será feira a identificação das diferentes urnas e se for preciso uma urna backup, seria possível? como que funcionaria?
