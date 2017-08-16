@@ -49,7 +49,7 @@ A APP fez um contrato de cooperação técnica com um emprestimo com garantia da
 
 Os eleitores poderão votar em qualquer escola do seu núcleo.
 
-E se o eleitor for votar em mais de uma escola? 
+**E se o eleitor for votar em mais de uma escola? **
 
 A base de dados é unica, portanto, é possível votar em mais de um local de votação no mesmo núcleo, mas neste caso, no momento em que for identificada a duplicidade é aplicado artigo 68 da Comissão eleitoral e o eleitor é penalizado.
  
