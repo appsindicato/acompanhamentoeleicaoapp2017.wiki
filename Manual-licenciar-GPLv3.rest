@@ -1,3 +1,5 @@
+Por Everton dos Santos Silva Rodrigues
+
 Manual disponibilizar o código na licença GPLv3
 
 É importante compreender que para o código ser verdadeiramente livre é necessário existir a documentação do código fonte. A documentação do código fonte é tarefa da equipe de desenvolvimento. Sem documentação do código fonte, o software mesmo que disponibilizado em local público para download, não será livre, isto porque sem a documentação outros desenvolvedores não terão condições de compreender aquilo que está escrito e qual é função de daquele código.
@@ -8,8 +10,9 @@ Para ser um software livre, é preciso licenciar o software em um licença que p
 
 Portanto:
 
-1) a documentação do código é fundamental para o código ser realmente livre;
-2) já foi criado o repositório github para o código a partir da conta APP Sindicato. Lá já tem o aquivo LICENSE com a licença GPLv3 https://www.gnu.org/licenses/agpl.txt
+1) sugiro que o código da urna eletrônica seja disponibilizado na licença gpl3;
+2) a documentação do código é fundamental para o código ser realmente livre;
+3) já foi criado o repositório github para o código a partir da conta APP Sindicato. Lá já tem o aquivo LICENSE com a licença GPLv3 https://www.gnu.org/licenses/agpl.txt
 
 	O link para o repositório é https://github.com/appsindicato/APP-Sindicado-Eleicoes. 
 	Neste link mencionado acima os desenvolvedores podem fazer upload dos códigos e ir atualizando automaticamente com comandos do Git SVN
@@ -18,7 +21,7 @@ Portanto:
 	Denominei o projeto como APP-Sindicato-Eleições. Se necessário for podemos trocar o nome. 
 	O arquivo LICENSE é importante ter na raiz do sistema.
 
-3) END OF TERMS AND CONDITIONS
+4) END OF TERMS AND CONDITIONS
 
 How to Apply These Terms to Your New Programs
 
